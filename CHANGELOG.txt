@@ -1,0 +1,137 @@
+**ASSIGNMENT 1.01**
+
+01/26/24 12:00PM -
+*Wrote method for printing ASCII graphics
+*Wrote method for generating rectangular terrain based on parameters
+*Added code for connecting two randomly placed exits on each side of the map using a path
+*Added code for randomly placing the centers and marts
+
+01/28/24 2:00PM -
+*Moved building creation to its own method and added pokemart
+*Wrote code for pathing the buildings to the nearest path
+
+**ASSIGNMENT 1.02**
+
+01/31/24 11:45AM - 
+*Created Map struct to hold array of tiles and exit points
+
+02/01/24 6:45PM -
+*Made array of pointers to maps
+*Wrote code to take user input and move to different maps accordingly
+*Wrote code to ensure paths line up with adjacent maps
+*Wrote code allowing the player to fly to a given map
+
+02/04/24 2:00PM -
+*Limited building spawns to random chance based on distance from the center of the map'
+
+02/05/24 2:00PM -
+*Added mountain tiles to block off roads that would lead out of bounds of the world
+
+02/06/24 5:30PM -
+*Fixed a bug where going to the far right of the world would cause the game to crash or output a strange array of random characters
+
+**ASSIGNMENT 1.03**
+
+02/08/24 6:00PM -
+*Wrote code to place and keep track of PC location
+*Created structs for cost computing and holding trainer info
+*Created int arrays to hold cost maps for hiker and rival
+*Wrote method to find the cost of given coordinates on a map depending on the trainer type
+*Wrote method (using given code as a basis) that uses Dijkstra's Algorithm to generate cost maps and write them to the int arrays
+*Wrote method to print "cost maps"
+
+**ASSIGNMENT 1.04**
+
+02/13/24 4:00PM -
+*Expanded on npc struct and added pointers to npcs in both the map and tile structs
+*Created method to place trainers on the map
+*Ensured trainers cannot spawn on terrain that they shouldn't
+*Created method to make trainers move to their next position when the user inputs 'r'
+*Wrote different algorithms for each trainer type
+*Fixed an infinite loop caused when the pc cannot be reached
+
+02/15/24 4:00PM -
+*Changed NPC struct to Character struct which PC is now a part of (changed existing code respectively)
+*Implemented heap in a 'step' method to take all turns until it is the player's turn
+
+02/16/24 12:30PM - 
+*Implemented 'run' method to repeatedly 'step' until the program is killed (with small delay between moves)
+*Changed worldX and worldY to global variables and tweaked "printGame" arguments
+
+**ASSIGNMENT 1.05**
+
+02/27/24 7:00PM -
+*Implemented curses
+*Added color to the map
+*Added ability for PC to move up, down, left, and right
+
+02/29/24 6:00PM -
+*Added ability for PC to move diagonally and stand still
+*Added additional input options (letter keys)
+*Added ability to enter buildings and open trainer list
+*Implemented method to display trainers and their distances in the trainer list
+
+03/05/24 12:00PM -
+*Added ability for trainers to be "defeated" when they run into the PC or the PC runs into them (rival and hiker stop moving after they are defeated)
+
+03/07/24 2:00PM -
+*Added textbox textbox menu for trainer battles as well as basic functionality for "fight" and "run" commands
+
+**ASSIGNMENT 1.06**
+
+03/21/24 4:00PM -
+*Ported code to C++ including classes for character and map
+*Added ability for pc to move between maps
+
+03/23/24 1:00PM -
+*Maintained turn order across maps
+*Altered code to redraw cost maps after pc moves but BEFORE characters move
+*Added the ability to fly to a selected map
+
+**ASSIGNMENT 1.07**
+
+03/29/24 1:00PM -
+*Wrote function to find pokedex in two possible places
+*Wrote struct for Pokemon and function to fill array of pokemon using the csv
+
+03/30/24 12:00PM -
+*Wrote structs for the other csvs
+*Wrote function to fill array of moves with the move csv
+*Wrote function to fill in empty slots in csv with INT_MAX
+
+04/01/24 1:00PM -
+*Wrote methods to fill arrays with csv data for remaining csvs
+*Wrote code to take user input and print the corresponding csv
+
+**ASSIGNMENT 1.08**
+
+04/04/24 5:00PM -
+*Wrote struct to hold pokemon information
+*Started method for making a new pokemon struct
+*Fixed a bug that occured when reading data
+
+04/05/24 12:00PM -
+*Finished method to fill in pokemon information
+*Wrote method to calculate pokemon stats based on base stat, iv, and level
+*Wrote method and placeholder ui for encountering pokemon in the base
+
+04/08/24 2:00PM -
+*Added party to character struct to hold up to 6 pokemon for pc and trainers
+*Added to trainer generation to fill their party
+*PC can now move through forest tiles if they own a grass or bug type
+*PC can now move through mountain tiles if they own a rock or ground type
+*PC can now move through water tiles if they own a water type
+*Made terrains contain different pokemon depending on their types
+
+**ASSIGNMENT 1.09**
+
+04/11/24 4:00PM -
+*Implemented outside-of-combat bag use
+*Implemented trainer battles
+  *Implemented attacking
+  *Implemented bag use
+  *Implemented Pokemon swapping
+*Made an altered version of trainer battles for wild encounters
+  *Implemented catching
+  *Implemented running
+*Made Pokemon centers/marts actually do something
